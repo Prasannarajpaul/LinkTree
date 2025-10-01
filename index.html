@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futuristic Linktree</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0a0a0f;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(90deg, #7d00ff, #00eaff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    .link {
+      text-decoration: none;
+      color: #fff;
+      padding: 15px;
+      margin: 10px 0;
+      border: 2px solid #444;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 1.2rem;
+      transition: all 0.3s ease;
+    }
+
+    .link:hover {
+      border-color: #00eaff;
+      background: rgba(0, 234, 255, 0.1);
+      box-shadow: 0 0 15px #00eaff;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+      .link {
+        font-size: 1rem;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>⚔️ Prasannas Linktree ⚔️</h1>
+  <div class="links">
+    <a href="https://instagram.com/" target="_blank" class="link">Instagram</a>
+    <a href="https://facebook.com/" target="_blank" class="link">Facebook</a>
+    <a href="https://wa.me/919999999999" target="_blank" class="link">WhatsApp</a>
+    <a href="mailto:yourname@example.com" class="link">Gmail</a>
+    <a href="https://github.com/" target="_blank" class="link">GitHub</a>
+  </div>
+</body>
+</html>
